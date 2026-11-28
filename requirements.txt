@@ -1,0 +1,4 @@
+gradio==6.31.0
+scikit-learn==1.6.1
+nltk==3.9.1
+joblib
